@@ -1,3 +1,6 @@
 /bot-data/
 /result
 /music-bot-super-chat
+
+# yt-dlp fragment temp files
+*-Frag*
